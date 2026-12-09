@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "1.3.4",
+  "versionCode": 27,
+  "versionName": "1.3.5",
   "apkUrl": "https://github.com/germangd/GestionYa-updates/releases/download/aire-celular/AIRE-Celular.apk",
-  "sha256": "",
-  "notas": "Stripchat más estable: reconexión RTMP automática, bitrate 4 Mbps @ 1080p30, AAC 48 kHz."
+  "sha256": "70f44c3b43f65e1464bf4a3e9f54728280a8eed06894064ba522f8d1b0742a33",
+  "notas": "Thank you y Give me tokens en inglés. 1080p30 a 4.5 Mbps, keyframe cada 2 s, AAC 128 kbps."
 }
