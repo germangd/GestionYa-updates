@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "1.4.0",
+  "versionCode": 33,
+  "versionName": "1.4.1",
   "apkUrl": "https://github.com/germangd/GestionYa-updates/releases/download/aire-celular/AIRE-Celular.apk",
-  "sha256": "32525911866bc8f1728b97ca5160c14de02e54b47266c63e86dabe87eb3fcefd",
-  "notas": "Chat con → ES, responder desde el celular y traducir respuestas a varios idiomas (iniciá sesión en Sala una vez)."
+  "sha256": "6881d46af3edcab393ab61e30d2367a9c2c4561248e45c86087bb66e659000db",
+  "notas": "UI más limpia (Ajustes colapsados, CTA Ir vivo/Cortar). Espectador: si hay bloqueo de región (Cuenta Oculta / AR) abre el espejo xHamsterLive."
 }
