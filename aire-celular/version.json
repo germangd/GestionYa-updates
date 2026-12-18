@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "1.4.2",
+  "versionCode": 35,
+  "versionName": "1.4.3",
   "apkUrl": "https://github.com/germangd/GestionYa-updates/releases/download/aire-celular/AIRE-Celular.apk",
-  "sha256": "2d4f69070ff1e7aba3ca49af61f212952a2e1ded8af2baa4aacce2d18cdc0247",
-  "notas": "Espectador embebido en la cabina (como en PC). Fallback región xHamsterLive si hay Cuenta Oculta / bloqueo AR."
+  "sha256": "4be28895faa3e11d0309f5f5de45f38b2443565c3324145f11f7127b89d547e4",
+  "notas": "Mas estable en vivo: no abre el espectador solo, reconecta RTMP y Cortar de la notificacion corta de verdad."
 }
