@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "1.4.3",
+  "versionCode": 36,
+  "versionName": "1.4.4",
   "apkUrl": "https://github.com/germangd/GestionYa-updates/releases/download/aire-celular/AIRE-Celular.apk",
-  "sha256": "4be28895faa3e11d0309f5f5de45f38b2443565c3324145f11f7127b89d547e4",
-  "notas": "Mas estable en vivo: no abre el espectador solo, reconecta RTMP y Cortar de la notificacion corta de verdad."
+  "sha256": "29505a9ce13cbbe7048ae3df2e1b0207ffa1900b01a30e396ca0067264a07bf9",
+  "notas": "Al cambiar de camara vuelve el encuadre ancho, sin zoom."
 }
