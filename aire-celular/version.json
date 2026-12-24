@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "1.4.4",
-  "apkUrl": "https://github.com/germangd/GestionYa-updates/releases/download/aire-celular/AIRE-Celular.apk",
-  "sha256": "29505a9ce13cbbe7048ae3df2e1b0207ffa1900b01a30e396ca0067264a07bf9",
-  "notas": "Al cambiar de camara vuelve el encuadre ancho, sin zoom."
+    "apkUrl":  "https://github.com/germangd/GestionYa-updates/releases/download/aire-celular/AIRE-Celular.apk",
+    "sha256":  "094983bec748cd0e6a45b0a986ae926254e0fe351a9cc41f4fa3023407f5d863",
+    "versionCode":  38,
+    "versionName":  "1.4.6",
+    "notas":  "Arreglo del micrófono: la app pide y confirma los permisos de cámara y micrófono antes de transmitir."
 }
