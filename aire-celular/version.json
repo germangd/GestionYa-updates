@@ -1,7 +1,7 @@
 {
     "apkUrl":  "https://github.com/germangd/GestionYa-updates/releases/download/aire-celular/AIRE-Celular.apk",
-    "sha256":  "094983bec748cd0e6a45b0a986ae926254e0fe351a9cc41f4fa3023407f5d863",
-    "versionCode":  38,
-    "versionName":  "1.4.6",
-    "notas":  "Arreglo del micrófono: la app pide y confirma los permisos de cámara y micrófono antes de transmitir."
+    "sha256":  "fefa98c227292f1145851106834f05ed651674744aae6e20ff124179c890145e",
+    "versionCode":  39,
+    "versionName":  "1.4.7",
+    "notas":  "Arreglo de la pantalla en blanco al escanear el QR: la vista previa aparece enseguida y, si no conecta con la PC, muestra el motivo."
 }
