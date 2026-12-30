@@ -1,7 +1,7 @@
 {
     "apkUrl":  "https://github.com/germangd/GestionYa-updates/releases/download/aire-celular/AIRE-Celular.apk",
-    "sha256":  "9507a61bd28903695f2236cf2f5530f10fcc9855ba249b63a27046b149f49871",
-    "versionCode":  40,
-    "versionName":  "1.4.8",
-    "notas":  "Acepta el certificado de AIRE también en la señal wss de la red local, para que la cámara vuelva a conectar."
+    "sha256":  "12e58e5bed3cf177f982a8ed950366e5b5bc4c09dc35ad1869da4837d4e08c6d",
+    "versionCode":  41,
+    "versionName":  "1.4.9",
+    "notas":  "Thank you con cola de propinas públicas, Show time, meta del vivo, ficha de usuario y autotraducción del chat. La respuesta propuesta no se envía sola."
 }
